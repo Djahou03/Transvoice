@@ -1,4 +1,4 @@
-# TransVox
+# TransVoice
 
 TransVox est une application de traduction automatique et de transcription vocale. Elle permet de convertir de l'audio en texte et de traduire ce texte dans plusieurs langues en utilisant des modèles de traitement du langage naturel (NLP).
 
